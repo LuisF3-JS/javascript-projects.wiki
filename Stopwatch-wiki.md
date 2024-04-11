@@ -168,7 +168,7 @@ Las horas, minutos, y segundos se calculan aplicando la lógica anterior.
 
 La línea de código anterior calcula los segundos tomando el resto de la división de timer entre 60.
 
-Ver función
+Ver función [updateStopwatchDisplay()](https://github.com/LuisF3-JS/javascript-projects/wiki/Stopwatch-wiki#:~:text=%7D%0A%20%20%20%20%7D%3B-,updateStopwatchDisplay,-%3A%20Calcula%20las%20horas "función updateStopwatchDisplay()")
 
 En nuestro programa, **un segundo es igual a 1000 milisegundos.**
 
