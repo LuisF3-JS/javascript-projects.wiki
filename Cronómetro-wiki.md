@@ -1,6 +1,9 @@
 # Stopwatch
 
 #### Proyecto en desarrollo
+## Proyecto
+[![Code](https://img.shields.io/badge/Code-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js")
+[![Project](https://img.shields.io/badge/Project-%234caf50.svg?logo=github&logoColor=white)](https://codesandbox.io/p/sandbox/dazzling-robinson-gw94kg "CodeSandbox - stopwatch")
 
 **`setInterval()`** es un método que se utiliza para llamar a una función o ejecutar un fragmento de código de forma repetida con un retardo de tiempo fijo entre cada llamada.
 
@@ -504,13 +507,11 @@ Esta línea de código espera a que se cargue completamente la página web y lue
 
 En resumen, este código implementa un cronómetro con funciones para iniciar, detener, reiniciar y actualizar la visualización del tiempo. Además, cambia el color de la interfaz y muestra un mensaje según el tiempo transcurrido.
 
-
-## Código completo
-[![main.js](https://img.shields.io/badge/main.js-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://code.visualstudio.com/ "código completo - main.js")
-
+## Proyecto
+[![Code](https://img.shields.io/badge/Code-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js")
+[![Project](https://img.shields.io/badge/Project-%234caf50.svg?logo=github&logoColor=white)](https://codesandbox.io/p/sandbox/dazzling-robinson-gw94kg "CodeSandbox - stopwatch")
 
 ## Gestión de memoria
-
 El código no muestra signos directos de una fuga de memoria. Sin embargo, hay algunas cosas a considerar para evitar posibles problemas de rendimiento o fugas de memoria en el futuro:
 
 * Eliminación de **`EventListeners`**: Es importante eliminar los **`EventListeners`** cuando ya no son necesarios para evitar fugas de memoria. En tu código, los **`EventListeners`** se agregan a los botones en **`initializeApp()`**, pero nunca se eliminan. Podrías considerar eliminar estos **`EventListeners`** cuando se detiene el cronómetro o se reinicia la aplicación.
