@@ -1,9 +1,6 @@
 # Stopwatch
 
 #### Proyecto en desarrollo
-## Proyecto
-[![Code](https://img.shields.io/badge/Code-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js")
-[![Project](https://img.shields.io/badge/Project-%234caf50.svg?logo=github&logoColor=white)](https://codesandbox.io/p/sandbox/dazzling-robinson-gw94kg "CodeSandbox - stopwatch")
 
 **`setInterval()`** es un método que se utiliza para llamar a una función o ejecutar un fragmento de código de forma repetida con un retardo de tiempo fijo entre cada llamada.
 
@@ -506,10 +503,6 @@ agrega un escuchador de eventos al objeto global **`window`**. Aquí está lo qu
 Esta línea de código espera a que se cargue completamente la página web y luego llama a la función **`initializeApp`**. Esto es útil para asegurarse de que todos los elementos de la página estén listos antes de ejecutar cualquier código relacionado con la aplicación.
 
 En resumen, este código implementa un cronómetro con funciones para iniciar, detener, reiniciar y actualizar la visualización del tiempo. Además, cambia el color de la interfaz y muestra un mensaje según el tiempo transcurrido.
-
-## Proyecto
-[![Code](https://img.shields.io/badge/Code-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js")
-[![Project](https://img.shields.io/badge/Project-%234caf50.svg?logo=github&logoColor=white)](https://codesandbox.io/p/sandbox/dazzling-robinson-gw94kg "CodeSandbox - stopwatch")
 
 ## Gestión de memoria
 El código no muestra signos directos de una fuga de memoria. Sin embargo, hay algunas cosas a considerar para evitar posibles problemas de rendimiento o fugas de memoria en el futuro:
