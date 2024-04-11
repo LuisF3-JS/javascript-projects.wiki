@@ -128,7 +128,7 @@ Formatear los milisegundos
 
 Crear una función para agregar ceros a los valores de tiempo (horas, minutos, segundos o milisegundos) para que siempre tengan dos dígitos.
 
-Ver funcione [pad()](https://github.com/LuisF3-JS/javascript-projects/wiki/Stopwatch-wiki#:~:text=%3B%0A%20%20%20%20%7D%3B-,pad,-%3A%20Esta%20funci%C3%B3n%20se "funcion pad()")
+Ver función [pad](https://github.com/LuisF3-JS/javascript-projects/wiki/Cron%C3%B3metro-wiki#:~:text=%3B%0A%20%20%20%20%7D%3B-,pad,-%3A%20Esta%20funci%C3%B3n%20se "función pad")
 
 Calcular los segundos
 
@@ -168,7 +168,7 @@ Las horas, minutos, y segundos se calculan aplicando la lógica anterior.
 
 La línea de código anterior calcula los segundos tomando el resto de la división de timer entre 60.
 
-Ver función [updateStopwatchDisplay()](https://github.com/LuisF3-JS/javascript-projects/wiki/Stopwatch-wiki#:~:text=%7D%0A%20%20%20%20%7D%3B-,updateStopwatchDisplay,-%3A%20Calcula%20las%20horas "función updateStopwatchDisplay()")
+Ver función [updateStopwatchDisplay](https://github.com/LuisF3-JS/javascript-projects/wiki/Cron%C3%B3metro-wiki#:~:text=Funci%C3%B3n-,updateStopwatchDisplay,-const%20updateStopwatchDisplay%20%3D "función updateStopwatchDisplay")
 
 En nuestro programa, **un segundo es igual a 1000 milisegundos.**
 
@@ -504,9 +504,6 @@ Esta línea de código espera a que se cargue completamente la página web y lue
 
 En resumen, este código implementa un cronómetro con funciones para iniciar, detener, reiniciar y actualizar la visualización del tiempo. Además, cambia el color de la interfaz y muestra un mensaje según el tiempo transcurrido.
 
-## Código 
-[![main.js](https://img.shields.io/badge/main.js-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js") 
-
 ## Gestión de memoria
 El código no muestra signos directos de una fuga de memoria. Sin embargo, hay algunas cosas a considerar para evitar posibles problemas de rendimiento o fugas de memoria en el futuro:
 
@@ -519,6 +516,9 @@ El código no muestra signos directos de una fuga de memoria. Sin embargo, hay a
 * **`Garbage Collection`**: **`JavaScript`** tiene un recolector de basura que se encarga de liberar la memoria de los objetos que ya no están siendo utilizados. Sin embargo, es posible que algunos objetos no se recojan de inmediato. Puedes utilizar herramientas de diagnóstico de navegador o **`Node.js`** para monitorear la utilización de la memoria y detectar posibles fugas.
 
 * Uso de **`let`** y **`const`**: En tu código, estás utilizando **`let`** para las variables que no cambian su valor después de la inicialización. Es recomendable usar **`const`** en su lugar siempre que sea posible, ya que puede ayudar a prevenir la reasignación accidental de variables y mejorar la legibilidad del código.
+
+## Código 
+[![main.js](https://img.shields.io/badge/main.js-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js") 
 
 En resumen, aunque el código actual no muestra signos directos de una fuga de memoria, siempre es una **buena práctica** seguir las pautas mencionadas anteriormente y **realizar pruebas de rendimiento para asegurarse de que el código funcione de manera eficiente y sin problemas de memoria.**
 
