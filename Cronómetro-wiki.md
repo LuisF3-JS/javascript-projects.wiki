@@ -537,7 +537,9 @@ MDN - Mozilla
 
 #### Es correcto
 
-- Modifica el código para que timeKeeper aumente en 1 de 0 a 999 en 1000 milisegundos y que los milisegundos se visualizen en 3 digítos en el elemento HTML o mejora la función [updateStopwatchDisplay()](https://github.com/LuisF3-JS/javascript-projects/wiki/Stopwatch-wiki#:~:text=%7D%0A%20%20%20%20%7D%3B-,updateStopwatchDisplay,-%3A%20Calcula%20las%20horas "función updateStopwatchDisplay()"). 
+- Modifica el código para que timeKeeper aumente en 1 de 0 a 999 en 1000 milisegundos y que los milisegundos se visualizen en 3 digítos en el elemento HTML o mejora la función [updateStopwatchDisplay()](https://github.com/LuisF3-JS/javascript-projects/wiki/Cron%C3%B3metro-wiki#:~:text=Funci%C3%B3n-,updateStopwatchDisplay,-const%20updateStopwatchDisplay%20%3D "función updateStopwatchDisplay()"). 
+
+https://github.com/LuisF3-JS/javascript-projects/wiki/Cron%C3%B3metro-wiki#:~:text=Funci%C3%B3n-,updateStopwatchDisplay,-const%20updateStopwatchDisplay%20%3D
 
 - **Buena práctica:** Seguir las pautas mencionadas anteriormente para evitar fuga de memoria y **realizar pruebas de rendimiento para asegurarse de que el código funcione de manera eficiente y sin problemas de memoria.**
 
