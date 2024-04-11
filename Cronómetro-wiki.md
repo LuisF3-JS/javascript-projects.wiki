@@ -504,6 +504,9 @@ Esta línea de código espera a que se cargue completamente la página web y lue
 
 En resumen, este código implementa un cronómetro con funciones para iniciar, detener, reiniciar y actualizar la visualización del tiempo. Además, cambia el color de la interfaz y muestra un mensaje según el tiempo transcurrido.
 
+## Código 
+[![main.js](https://img.shields.io/badge/main.js-%234caf50.svg?style=flat&logo=javascript&logoColor=white)](https://github.com/LuisF3-JS/javascript-projects/blob/main/project/stopwatch/main.js "código completo - main.js") 
+
 ## Gestión de memoria
 El código no muestra signos directos de una fuga de memoria. Sin embargo, hay algunas cosas a considerar para evitar posibles problemas de rendimiento o fugas de memoria en el futuro:
 
