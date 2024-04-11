@@ -128,7 +128,7 @@ Formatear los milisegundos
 
 Crear una función para agregar ceros a los valores de tiempo (horas, minutos, segundos o milisegundos) para que siempre tengan dos dígitos.
 
-Ver funciones
+Ver funcione [pad()](https://github.com/LuisF3-JS/javascript-projects/wiki/Stopwatch-wiki#:~:text=%3B%0A%20%20%20%20%7D%3B-,pad,-%3A%20Esta%20funci%C3%B3n%20se "funcion pad()")
 
 Calcular los segundos
 
